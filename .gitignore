@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# pytest / 测试产物
+.pytest_cache/
+reports/*
+screenshots/*
+!reports/.gitkeep
+!screenshots/.gitkeep
+
+# 环境与密钥
+.env
+
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
